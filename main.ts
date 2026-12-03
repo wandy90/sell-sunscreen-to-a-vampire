@@ -4,7 +4,8 @@
 // The pitch skips the usual coffin-and-garlic jokes and sells the one
 // thing four centuries of undeath have actually cost him: a sunrise
 // seen from the right side of the window. One tube of SPF 100, and
-// the next one is his. This program writes that single line to
+// the next one is his — no ash, no scorching, just morning, at last.
+// This program writes that single line to
 // entry.txt in the output directory, then reads it back and warns on
 // stderr if it ever strays outside the gate (1 to 199 characters,
 // one line).
@@ -20,7 +21,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const PITCH =
-  "Four hundred years of watching sunrises through a crack in the curtains. One tube of SPF 100 and the next one is yours — no ash, no coffin, just morning.";
+  "Four hundred years of watching sunrises through a crack in the curtains. One tube of SPF 100 and the next one is yours — no ash, no scorching, just morning, at last.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const target = join(outDir, "entry.txt");
